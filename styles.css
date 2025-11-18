@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    font-family: 'Fredoka One', cursive, sans-serif; 
+    background: linear-gradient(135deg, #87CEEB 0%, #00CED1 100%); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+.picture-board {
+    width: 90%;
+    max-width: 1200px; 
+    background: #FFFAFA; 
+    border-radius: 20px; 
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2); 
+    padding: 30px; 
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); 
+    gap: 20px; 
+}
+
+.picture-button {
+    background-color: #FFFFFF; 
+    border: 4px solid #66CDAA; 
+    border-radius: 18px; 
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    text-align: center;
+    
+    padding: 20px; 
+    aspect-ratio: 1 / 1; 
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around; 
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+.picture-button:hover {
+    border-color: #FFA500; 
+    background-color: #E0FFFF; 
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+}
+
+.picture-button img {
+    width: 90%; 
+    height: auto; 
+    flex-grow: 1; 
+    max-height: 100%; 
+    object-fit: contain; 
+    
+    margin: 0 0 15px 0; 
+    border-radius: 10px; 
+    border: 2px solid #ccc; 
+}
+
+.picture-button span {
+    display: block;
+    font-size: 2.5em; 
+    font-weight: normal; 
+    color: #1E90FF; 
+    text-transform: uppercase;
+    line-height: 1.1; 
+    font-family: 'Fredoka One', cursive;
+}
+
+body > img {
+    display: none;
+}

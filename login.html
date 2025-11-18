@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <style>
+
+   
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    body {
+        width: 100vw;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       
+        background: linear-gradient(135deg, #87CEEB 0%, #00CED1 100%); 
+        overflow: hidden;
+    }
+
+    form {
+        width: 350px;
+        padding: 30px;
+        background-color: #ffffff;
+        border-radius: 25px;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.3s ease-in-out;
+    }
+
+    form:hover {
+        transform: translateY(-5px);
+    }
+
+    h3 {
+        font-family: 'Fredoka One', cursive;
+        color: #1E90FF; 
+        margin-bottom: 25px;
+        font-size: 2.2em;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    input[type="text"],
+    input[type="password"] {
+        display: block;
+        margin: 15px auto;
+        width: 280px;
+        height: 45px;
+        padding: 0 15px;
+        border: 2px solid #66CDAA; 
+        border-radius: 15px;
+        font-size: 1.1em;
+        color: #333;
+        outline: none;
+        transition: all 0.3s ease;
+    }
+
+    input[type="text"]::placeholder,
+    input[type="password"]::placeholder {
+        color: #a0a0a0;
+        font-family: 'Open Sans', sans-serif;
+    }
+
+    input[type="text"]:focus,
+    input[type="password"]:focus {
+        
+        border-color: #FFA500; 
+        box-shadow: 0 0 8px rgba(255, 165, 0, 0.4);
+    }
+
+    input[type="submit"] {
+        display: block;
+        margin: 30px auto 10px auto;
+        width: 180px;
+        height: 50px;
+        background-color: #3CB371; 
+        color: white;
+        font-size: 1.3em;
+        font-weight: bold;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+        box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+        transition: background-color 0.3s ease, transform 0.2s ease;
+        font-family: 'Fredoka One', cursive;
+    }
+
+    input[type="submit"]:hover {
+
+        background-color: #2E8B57; 
+        transform: translateY(-3px);
+    }
+
+    input[type="submit"]:active {
+        transform: translateY(0);
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    </style>
+</head>
+
+<body>
+    
+    <form id="formLogin">
+        <h3>Olá! Faça Login</h3>
+        <input type="text" placeholder="Nome de Usuário" id="login">
+        <input type="password" placeholder="Sua Senha Secreta" id="Senha"> 
+        <input type="submit" value="Vamos Lá!"> 
+    </form>
+
+    <script>
+        document.getElementById('formLogin').addEventListener('submit', logar);
+
+        function logar(event){
+            event.preventDefault(); 
+            
+            var login = document.getElementById('login').value;
+            var Senha = document.getElementById('Senha').value; 
+            
+            var loginCorreto = "pedro";
+            var senhaCorreta = "pedro2026";
+            
+           
+            if(login == loginCorreto && Senha == senhaCorreta){ 
+                alert('Sucesso! Bem-vindo(a)!');
+                location.href = "index.html";
+            } else {
+                alert('Ops! Login ou Senha incorretos. Tente de novo!');
+            }
+        }
+    </script>
+
+</body>
+</html>
